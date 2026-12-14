@@ -1,68 +1,44 @@
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+
+# Excel 临时文件
+~$*.xlsx
+~$*.xls
+*.tmp
+
 # Python
 __pycache__/
 *.py[cod]
-*$py.class
-*.so
-.Python
-env/
+.venv/
 venv/
-ENV/
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
+env/
 *.egg-info/
-.installed.cfg
-*.egg
+.pytest_cache/
 
-# Flask
-instance/
-.webassets-cache
-
-# Environments
+# 本地配置与密钥（绝不提交）
 .env
-.venv
-env/
-venv/
-ENV/
-env.bak/
-venv.bak/
+.env.*
+config.local.*
+*_key.txt
+*_token.txt
+appkey*.txt
 
-# Logs
+# 输出与缓存
+out/
+tmp/
 *.log
-logs/
-app_debug.log
-app.log
-server.log
-
-# Uploads
-uploads/
-
-# Temp files
-temp_output/
 *.bak
-*.tmp
 
-# IDE
-.vscode/
-.idea/
+# 数据（大文件 / 版权敏感）
+*.pdf
+!templates/*.pdf
+文献PDF/
 
-# MongoDB
-*.wt
-*.lock
-*.bson
-*.json
-*.0
-*.1
-*.2
-mongod.lock
-
-# Specific project files
-token.txt 
+# 个人数据（防误传）
+患者*/
+医案原文*/
+*_pii.*
