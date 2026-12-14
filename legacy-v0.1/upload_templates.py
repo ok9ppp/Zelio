@@ -3,7 +3,7 @@ import datetime
 import os
 
 # MongoDB配置
-MONGO_URI = "mongodb://root:zqkz5vgv@therapy-mongodb.ns-4221v9wq.svc:27017/therapy_db?authSource=admin"
+MONGO_URI = "mongodb://<user>:<password>@therapy-mongodb.ns-4221v9wq.svc:27017/therapy_db?authSource=admin"
 client = MongoClient(MONGO_URI)
 db = client.get_database()
 

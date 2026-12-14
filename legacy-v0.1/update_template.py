@@ -4,7 +4,7 @@ import os
 import datetime
 
 # 连接到MongoDB
-mongo_uri = "mongodb://root:zqkz5vgv@therapy-mongodb.ns-4221v9wq.svc:27017/therapy_db?authSource=admin"
+mongo_uri = "mongodb://<user>:<password>@therapy-mongodb.ns-4221v9wq.svc:27017/therapy_db?authSource=admin"
 client = pymongo.MongoClient(mongo_uri)
 db = client["therapy_db"]
 fs = gridfs.GridFS(db)

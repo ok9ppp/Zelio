@@ -36,6 +36,12 @@
 - 根目录 README 重写为项目总览
 - LICENSE：代码 MIT、文档/Skill CC BY 4.0、示例数据 CC BY-NC 4.0
 
+### 安全
+
+- 清理 `legacy-v0.1/` 中 11 个文件里硬编码的 MongoDB 口令（替换为占位符）
+- 新增 `SECURITY.md`：说明泄露范围与需轮换的账号
+- **请立即轮换该数据库密码**（历史提交中仍有记录）
+
 ### 迁移
 
 - 旧版 Web 应用（app.py / templates / static 等，47 个文件）**完整保留**在 `legacy-v0.1/`，可随时回看或恢复

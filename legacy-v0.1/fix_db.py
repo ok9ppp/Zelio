@@ -2,7 +2,7 @@ from pymongo import MongoClient
 from bson import ObjectId
 
 # 连接数据库
-client = MongoClient('mongodb://root:zqkz5vgv@therapy-mongodb.ns-4221v9wq.svc:27017/therapy_db?authSource=admin')
+client = MongoClient('mongodb://<user>:<password>@therapy-mongodb.ns-4221v9wq.svc:27017/therapy_db?authSource=admin')
 db = client['therapy_db']
 
 # 查询所有卡片

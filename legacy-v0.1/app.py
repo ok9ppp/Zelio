@@ -70,7 +70,7 @@ app.config['JWT_ACCESS_TOKEN_EXPIRES'] = timedelta(days=1)
 app.config['UPLOAD_FOLDER'] = 'uploads'
 app.config['TEMPLATES_FOLDER'] = 'templates'
 app.config['MAX_CONTENT_LENGTH'] = 16 * 1024 * 1024  # 16MB max file size
-app.config['MONGO_URI'] = "mongodb://root:zqkz5vgv@therapy-mongodb.ns-4221v9wq.svc:27017/therapy_db?authSource=admin"
+app.config['MONGO_URI'] = "mongodb://<user>:<password>@therapy-mongodb.ns-4221v9wq.svc:27017/therapy_db?authSource=admin"
 app.config['SECRET_KEY'] = 'your-secret-key'  # 在生产环境中应该使用安全的密钥
 
 # 确保必要的目录存在
