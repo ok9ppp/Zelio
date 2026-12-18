@@ -57,7 +57,7 @@ python tools/wf-download.py "$WFDATA_APP_KEY" <docId> paper.pdf
 | 脚本 | 作用 |
 |---|---|
 | `l3-calc.py` | 比值法计算（b / F / Z / 比值） |
-| `l5-evidence-grade.py` | 证据灯（现行口径：有临床证据即 🟢） |
+| `l5-evidence-grade.py` | 为 L5 表二补 OCEBM / GRADE **记录层**两列（不作证据灯门槛） |
 | `build-tj-l6.py` | 痛经：流派归并 + 费用 + L6 五维排名（完整示例） |
 | `build-duohan-b3.py` | 多汗：L5 + 费用 + L6（含全文疗程合并，完整示例） |
 | `l6-fix-missing.py` | 修补 L6 缺失维度 |
