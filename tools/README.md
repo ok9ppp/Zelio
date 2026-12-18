@@ -57,12 +57,15 @@ python tools/wf-download.py "$WFDATA_APP_KEY" <docId> paper.pdf
 | 脚本 | 作用 |
 |---|---|
 | `l3-calc.py` | 比值法计算（b / F / Z / 比值） |
-| `l4-risk-score.py` | 计算方案风险值 R = Σ(w×p) |
-| `l5-evidence-grade.py` | 按 OCEBM/GRADE/样本量打证据灯 |
-| `build-tj-l6.py` | 痛经：族归并 + 费用 + L6 五维排名（完整示例） |
+| `l5-evidence-grade.py` | 证据灯（现行口径：有临床证据即 🟢） |
+| `build-tj-l6.py` | 痛经：流派归并 + 费用 + L6 五维排名（完整示例） |
 | `build-duohan-b3.py` | 多汗：L5 + 费用 + L6（含全文疗程合并，完整示例） |
 | `l6-fix-missing.py` | 修补 L6 缺失维度 |
 | `stats-project.py` | 统计各分册各层数据量 |
+
+> **L4 唯一标准（VIHI）**：`R = Σ(w×p)`，w = 1.0 / 0.0085 / 0.0015，p = CIOMS 中值 0.0005 / 0.005 / 0.05；禁用直接阻断。见 `skills/SKILL-L4安全核对.md`。
+> 旧口径（高危 100 / 中危 10 / 低危 1 × 剂量因子 × 儿童系数）的脚本已**废止**并移至 `tools/归档/l4-risk-score.py`，仅作设计史。
+> ⚠️ `l4-risk-score.py` 已不在本目录；如需重算风险值，请按 VIHI 公式自行实现（或参考 `skills/SKILL-L4安全核对.md` 的七步流程）。
 
 ---
 
